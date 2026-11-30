@@ -1,0 +1,72 @@
+here is the answers required in order 
+
+
+### EX: 1
+
+This exercise uses fork() to create a new process called a child process.
+
+After fork(), both processes continue running.
+
+If the result is 0, it is the child. If it is a positive number, it is the parent. If it is negative, an error happened.
+
+Each process prints its own PID using getpid().
+
+### EX: 2
+
+We use sleep 300 & to start a process in the background.
+
+Then, we use jobs to see the background processes.
+
+### EX: 3
+
+First, we use ps aux | grep sleep to find the sleep process and its PID.
+
+Then, we use kill with the PID to stop it.
+
+Finally, we run the same command again to check if the process is gone.
+
+### EX: 4
+
+We use kill -STOP PID to pause a process.
+
+To start it again, we use kill -CONT PID.
+
+### EX: 5
+
+This exercise uses two C files.
+
+file1.c contains the hello() function, and file2.c calls this function.
+
+We compile both files together using gcc file1.c file2.c -o output_program.
+
+Then, we run the program to see the message.
+
+We can change one file, compile again, and see the changes.
+
+### EX: 6
+
+First, we write a simple C program using printf.
+
+Then, we compile it using gcc simple_program.c -o simple_program.
+
+We use ldd to see the shared libraries needed by the program when it runs.
+
+### PART 2: WHAT IS THE JOB OF THE LINKER?
+
+The linker connects different object files together to make one complete program.
+
+For example, it connects the hello() function in file1.c with its call in file2.c.
+
+After that, we get a program that we can run.
+
+### PART 3: WHAT IS THE JOB OF THE LOADER?
+
+The loader takes the executable file and loads it into memory so the program can run.
+
+The steps are:
+
+Source Code → Translator → Object Code → Linker → Executable File → Loader → Memory.
+
+In EX: 6, ldd helps us see the shared libraries needed by the program.
+
+## i used Ai only wiht Grammer correction and spelling 
